@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="text_primary">#4A3226</color>
+    <color name="text_secondary">#7A5A48</color>
+
+    <color name="background">#FFF9F4</color>
+    <color name="card">#F6EDE8</color>
+    <color name="border">#D9C7BF</color>
+
+    <!-- Blue -->
+    <color name="blue0">#F5FAFF</color>      <!-- near white -->
+    <color name="blue1">#D9ECFF</color>
+    <color name="blue2">#9CCBFF</color>
+    <color name="blue3">#5594E8</color>
+    <color name="blue4">#1E4B85</color>      <!-- text -->
+
+    <!-- Orange -->
+    <color name="orange0">#FFF9F4</color>
+    <color name="orange1">#FFE3CF</color>
+    <color name="orange2">#FFC29A</color>
+    <color name="orange3">#EE915A</color>
+    <color name="orange4">#8A3F12</color>
+
+    <!-- Teal -->
+    <color name="teal0">#F2FDF9</color>
+    <color name="teal1">#CFF7EC</color>
+    <color name="teal2">#7FE6CC</color>
+    <color name="teal3">#2DB596</color>
+    <color name="teal4">#0E5A4A</color>
+
+    <!-- Pink -->
+    <color name="pink0">#FFF6F8</color>
+    <color name="pink1">#FFE3EA</color>
+    <color name="pink2">#FFB8C9</color>
+    <color name="pink3">#E8799A</color>
+    <color name="pink4">#8C2D4C</color>
+
+    <!-- Lavender -->
+    <color name="lavender0">#F8F5FF</color>
+    <color name="lavender1">#ECE4FF</color>
+    <color name="lavender2">#C9B5FF</color>
+    <color name="lavender3">#9A80E6</color>
+    <color name="lavender4">#47338F</color>
+
+
+
+</resources>

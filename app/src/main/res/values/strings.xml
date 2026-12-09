@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">AnimalRescue</string>
+
+    <string name="titulo">Refugio Animal</string>
+    <string name="descripcion">¡Nuestros amigos 🐾 te dan la bienvenida!</string>
+
+
+
+    <string name="dog2">Marvin</string>
+    <string name="dog2_description">Pequeño cachorro de Beagle lleno de energía que hará las delicias de los pequeños de la casa.</string>
+
+    <string name="cat2">Domino</string>
+    <string name="cat2_description">Tranquilo y sosegado, a Domino le gustan las tardes de pelis en casa. Sube a todos los sofás y le fascina el cantar de los pájaros por las mañanas.</string>
+
+    <string name="dog1">Zarpas</string>
+    <string name="dog1_description">Tranquilo y casero, a Zarpas le gustan los largos paseos y descansar a tus pies cuando regresas de un día largo en el trabajo.</string>
+
+    <string name="cat1">Pansy</string>
+    <string name="cat1_description">Escurridiza y ágil, a esta gatita le gustan las alturas y correr por los pasillos. Disfruta de que le presten atención y es muy sociable con otros animales.</string>
+
+    <string name="cat3">Endivia</string>
+    <string name="cat3_description">Muy cariñosa y buena con los niños. A Endivia le gustan los días soleados y las caricias detrás de las orejas. Su pelaje es muy suave y adora ser cepillada.</string>
+
+    <string name="dog3">Lila</string>
+    <string name="dog3_description">Llena de energía, disfruta de perseguir a los pájaros en sus paseos, y de perseguir la pelota. Le gustan los abrazos y dormir acurrucada cerca del radiador.</string>
+
+    <string name="cats_description">Tranquilos, ágiles, cariñosos y con una personalidad especial. Los gatos son compañeros llenos de amor que adoran un ambiente tranquilo y descansar al lado de sus seres queridos. Los juegos están llenos de carreras y saltos, las siestas de ronroneos y caricias.</string>
+
+    <string name="dogs_description">El mejor amigo del hombre. Leales, obedientes y llenos de energía. Les encanta la atención y las caricias y cualquier momento es bueno para salir a jugar. Amantes de los paseos, los perros adoran perseguir pelotas y jugar con sus amigos.</string>
+</resources>

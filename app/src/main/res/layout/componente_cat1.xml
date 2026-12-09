@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+             android:layout_height="match_parent">
+
+
+
+    <LinearLayout
+        android:id="@+id/mascota"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:orientation="horizontal"
+        android:background="@color/card"
+        android:layout_marginTop="20dp"
+        tools:ignore="MissingConstraints" >
+
+        <ImageView
+            android:id="@+id/img_mascota"
+            android:layout_width="90dp"
+            android:layout_height="90dp"
+            android:layout_marginStart="5dp"
+            android:layout_marginTop="5dp"
+
+
+            android:src="@drawable/cat1"
+            tools:ignore="MissingConstraints" />
+
+        <LinearLayout
+            android:id="@+id/textos_mascota"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+
+            >
+
+            <TextView
+                android:id="@+id/nombre_mascota"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/cat1"
+                android:layout_marginTop="10dp"
+                android:layout_marginStart="10dp"
+
+                android:textAlignment="center"
+
+                style="@style/nombre_mascota"
+                />
+
+            <TextView
+                android:id="@+id/descripcion_mascota"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/cat1_description"
+
+                android:layout_marginStart="10dp"
+
+                style="@style/descripcion_mascota"
+                />
+
+        </LinearLayout>
+
+
+    </LinearLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

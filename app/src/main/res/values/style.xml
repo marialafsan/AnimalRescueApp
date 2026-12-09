@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name = "texto">
+        <item name = "android:fontFamily">@font/opensans</item>
+        <item name = "android:textColor">@color/text_primary</item>
+        <item name = "android:textSize">16sp</item>
+    </style>
+
+
+    <style name = "titulo">
+        <item name = "android:fontFamily">@font/nunito_black</item>
+        <item name = "android:textColor">@color/text_secondary</item>
+        <item name = "android:textSize">40sp</item>
+    </style>
+
+    <style name="nombre_mascota">
+        <item name = "android:fontFamily">@font/nunito_extrabold</item>
+        <item name="android:textStyle">bold</item>
+        <item name = "android:textColor">@color/text_primary</item>
+        <item name = "android:textSize">26sp</item>
+    </style>
+
+    <style name="descripcion_mascota">
+        <item name = "android:fontFamily">@font/opensans</item>
+        <item name = "android:textColor">@color/text_primary</item>
+        <item name = "android:textSize">12sp</item>
+    </style>
+
+    <style name = "descripcion">
+        <item name = "android:fontFamily">@font/playfairdisplay</item>
+        <item name = "android:textColor">@color/text_primary</item>
+        <item name = "android:textSize">18sp</item>
+    </style>
+
+    <style name = "txt_botones">
+        <item name = "android:fontFamily">@font/nunito_black</item>
+        <item name = "android:textSize">18sp</item>
+    </style>
+
+    <style name = "titulo_mascotas">
+        <item name = "android:fontFamily">@font/nunito_black</item>
+        <item name = "android:textSize">30sp</item>
+    </style>
+
+</resources>
